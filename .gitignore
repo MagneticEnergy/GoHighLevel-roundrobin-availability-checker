@@ -1,0 +1,10 @@
+node_modules/
+.env
+*.log
+*-sa.json
+google-sa.json
+credentials/
+service-account.local.json
+service-account.json
+oauth-client.local.json
+oauth-client.json
